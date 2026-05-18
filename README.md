@@ -8,7 +8,8 @@
 
 <!-- 🔥 Banner Image -->
 <p align="center">
-  <img src="  https://copilot.microsoft.com/shares/iUPWDQRANd2gm9FCf1mvB " alt="banner" width="100%" />
+  <img src="https://copilot.microsoft.com/th/id/BCO.2030cf21-d62b-44ec-8cfb-ab9a51840f58.png" width="100%" alt="GitHub Banner">
+
 </p>
 
 ---
